@@ -34,3 +34,12 @@ D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_CxP\Cap
 D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Controlador_CxP\obj\Debug\Capa_Controlador_CxP.csproj.CopyComplete
 D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Controlador_CxP\obj\Debug\Capa_Controlador_CxP.dll
 D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Controlador_CxP\obj\Debug\Capa_Controlador_CxP.pdb
+C:\AS2\MDI_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Controlador_CxP\bin\Debug\Capa_Controlador_CxP.dll
+C:\AS2\MDI_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Controlador_CxP\bin\Debug\Capa_Controlador_CxP.pdb
+C:\AS2\MDI_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Controlador_CxP\bin\Debug\Capa_Modelo_CxP.dll
+C:\AS2\MDI_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Controlador_CxP\bin\Debug\Capa_Modelo_CxP.pdb
+C:\AS2\MDI_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Controlador_CxP\obj\Debug\Capa_Controlador_CxP.csproj.AssemblyReference.cache
+C:\AS2\MDI_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Controlador_CxP\obj\Debug\Capa_Controlador_CxP.csproj.CoreCompileInputs.cache
+C:\AS2\MDI_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Controlador_CxP\obj\Debug\Capa_Controlador_CxP.csproj.CopyComplete
+C:\AS2\MDI_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Controlador_CxP\obj\Debug\Capa_Controlador_CxP.dll
+C:\AS2\MDI_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Controlador_CxP\obj\Debug\Capa_Controlador_CxP.pdb

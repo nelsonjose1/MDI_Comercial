@@ -10,3 +10,9 @@ D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_Inventa
 D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_Inventario\Capa_Modelo_Inventario\obj\Debug\Capa_Modelo_Inventario.csproj.CoreCompileInputs.cache
 D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_Inventario\Capa_Modelo_Inventario\obj\Debug\Capa_Modelo_Inventario.dll
 D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_Inventario\Capa_Modelo_Inventario\obj\Debug\Capa_Modelo_Inventario.pdb
+C:\AS2\MDI_Comercial\codigo\modulos\comercial\MVC_Inventario\Capa_Modelo_Inventario\bin\Debug\Capa_Modelo_Inventario.dll
+C:\AS2\MDI_Comercial\codigo\modulos\comercial\MVC_Inventario\Capa_Modelo_Inventario\bin\Debug\Capa_Modelo_Inventario.pdb
+C:\AS2\MDI_Comercial\codigo\modulos\comercial\MVC_Inventario\Capa_Modelo_Inventario\obj\Debug\Capa_Modelo_Inventario.csproj.AssemblyReference.cache
+C:\AS2\MDI_Comercial\codigo\modulos\comercial\MVC_Inventario\Capa_Modelo_Inventario\obj\Debug\Capa_Modelo_Inventario.csproj.CoreCompileInputs.cache
+C:\AS2\MDI_Comercial\codigo\modulos\comercial\MVC_Inventario\Capa_Modelo_Inventario\obj\Debug\Capa_Modelo_Inventario.dll
+C:\AS2\MDI_Comercial\codigo\modulos\comercial\MVC_Inventario\Capa_Modelo_Inventario\obj\Debug\Capa_Modelo_Inventario.pdb

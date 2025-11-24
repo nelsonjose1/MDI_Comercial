@@ -42,3 +42,14 @@ D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_CxC\Cap
 D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_CxC\Capa_Modelo_CxC\obj\Debug\Capa_Modelo_CxC.csproj.CopyComplete
 D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_CxC\Capa_Modelo_CxC\obj\Debug\Capa_Modelo_CxC.dll
 D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_CxC\Capa_Modelo_CxC\obj\Debug\Capa_Modelo_CxC.pdb
+C:\AS2\MDI_Comercial\codigo\modulos\comercial\MVC_CxC\Capa_Modelo_CxC\bin\Debug\Capa_Modelo_CxC.dll
+C:\AS2\MDI_Comercial\codigo\modulos\comercial\MVC_CxC\Capa_Modelo_CxC\bin\Debug\Capa_Modelo_CxC.pdb
+C:\AS2\MDI_Comercial\codigo\modulos\comercial\MVC_CxC\Capa_Modelo_CxC\bin\Debug\BouncyCastle.Cryptography.dll
+C:\AS2\MDI_Comercial\codigo\modulos\comercial\MVC_CxC\Capa_Modelo_CxC\bin\Debug\itextsharp.dll
+C:\AS2\MDI_Comercial\codigo\modulos\comercial\MVC_CxC\Capa_Modelo_CxC\bin\Debug\BouncyCastle.Cryptography.xml
+C:\AS2\MDI_Comercial\codigo\modulos\comercial\MVC_CxC\Capa_Modelo_CxC\bin\Debug\itextsharp.xml
+C:\AS2\MDI_Comercial\codigo\modulos\comercial\MVC_CxC\Capa_Modelo_CxC\obj\Debug\Capa_Modelo_CxC.csproj.AssemblyReference.cache
+C:\AS2\MDI_Comercial\codigo\modulos\comercial\MVC_CxC\Capa_Modelo_CxC\obj\Debug\Capa_Modelo_CxC.csproj.CoreCompileInputs.cache
+C:\AS2\MDI_Comercial\codigo\modulos\comercial\MVC_CxC\Capa_Modelo_CxC\obj\Debug\Capa_Modelo_CxC.csproj.CopyComplete
+C:\AS2\MDI_Comercial\codigo\modulos\comercial\MVC_CxC\Capa_Modelo_CxC\obj\Debug\Capa_Modelo_CxC.dll
+C:\AS2\MDI_Comercial\codigo\modulos\comercial\MVC_CxC\Capa_Modelo_CxC\obj\Debug\Capa_Modelo_CxC.pdb

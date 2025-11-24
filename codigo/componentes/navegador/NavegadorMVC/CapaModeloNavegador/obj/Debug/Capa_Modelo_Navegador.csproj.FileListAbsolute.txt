@@ -10,3 +10,9 @@ D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\componentes\navegador\Navegad
 D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\componentes\navegador\NavegadorMVC\CapaModeloNavegador\obj\Debug\Capa_Modelo_Navegador.csproj.CoreCompileInputs.cache
 D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\componentes\navegador\NavegadorMVC\CapaModeloNavegador\obj\Debug\Capa_Modelo_Navegador.dll
 D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\componentes\navegador\NavegadorMVC\CapaModeloNavegador\obj\Debug\Capa_Modelo_Navegador.pdb
+C:\AS2\MDI_Comercial\codigo\componentes\navegador\NavegadorMVC\CapaModeloNavegador\bin\Debug\Capa_Modelo_Navegador.dll
+C:\AS2\MDI_Comercial\codigo\componentes\navegador\NavegadorMVC\CapaModeloNavegador\bin\Debug\Capa_Modelo_Navegador.pdb
+C:\AS2\MDI_Comercial\codigo\componentes\navegador\NavegadorMVC\CapaModeloNavegador\obj\Debug\Capa_Modelo_Navegador.csproj.AssemblyReference.cache
+C:\AS2\MDI_Comercial\codigo\componentes\navegador\NavegadorMVC\CapaModeloNavegador\obj\Debug\Capa_Modelo_Navegador.csproj.CoreCompileInputs.cache
+C:\AS2\MDI_Comercial\codigo\componentes\navegador\NavegadorMVC\CapaModeloNavegador\obj\Debug\Capa_Modelo_Navegador.dll
+C:\AS2\MDI_Comercial\codigo\componentes\navegador\NavegadorMVC\CapaModeloNavegador\obj\Debug\Capa_Modelo_Navegador.pdb

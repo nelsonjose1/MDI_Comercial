@@ -29,20 +29,20 @@ namespace Capa_Vista_Comercial
             };
 
             string[] columnas = {
-                    "tbl_pago_cxc",
-                    "Pk_Id_Pago",
-                    "Fk_Id_Documento",
-                    "Cmp_Fecha_Pago",
-                    "Cmp_Monto_Pago",
-                    "Cmp_Descripcion"
+                    "tbl_perfil",
+                    "Pk_Id_Perfil",
+                    "Cmp_Puesto_Perfil",
+                    "Cmp_Descripcion_Perfil",
+                    "Cmp_Estado_Perfil",
+                    "Cmp_Tipo_Perfil"
                 };
 
             string[] sEtiquetas = {
-                    "Id Pago",
-                    "Documento",
-                    "Fecha de pago",
-                    "Monto de pago",
-                    "Descripcion"
+                    "Perfil",
+                    "Puesto",
+                    "Descripcion Perfil",
+                    "Estado",
+                    "Tipo Perfil"
                 };
 
 
