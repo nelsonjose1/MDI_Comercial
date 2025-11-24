@@ -358,6 +358,13 @@ namespace Capa_Vista_Comercial
             // Ir a inventario
             Frm_Inventario_Historico irInventario = new Frm_Inventario_Historico();
             irInventario.Show();
+
+            ctrlBitacora.RegistrarAccion(
+                Cls_Usuario_Conectado.iIdUsuario,
+                4405,
+                "Ingresó al submódulo de Inventario",
+                true   // sigue logueado
+            );
         }
 
         private void comprasToolStripMenuItem_Click(object sender, EventArgs e)
@@ -365,6 +372,13 @@ namespace Capa_Vista_Comercial
             // Raul Ramirez
             Frm_Compras irCompras = new Frm_Compras();
             irCompras.Show();
+
+            ctrlBitacora.RegistrarAccion(
+                Cls_Usuario_Conectado.iIdUsuario,
+                4401,
+                "Ingresó al submódulo de Compras",
+                true   // sigue logueado
+            );
         }
 
         private void cuentasPorPagarToolStripMenuItem_Click(object sender, EventArgs e)
@@ -372,6 +386,12 @@ namespace Capa_Vista_Comercial
             // Diego Saquil
             Frm_CxP_Gestion irCxP = new Frm_CxP_Gestion();
             irCxP.Show();
+            ctrlBitacora.RegistrarAccion(
+                Cls_Usuario_Conectado.iIdUsuario,
+                4403,
+                "Ingresó al submódulo de Cuentas por Pagar",
+                true   // sigue logueado
+            );
         }
 
         private void ventasFacturasToolStripMenuItem_Click(object sender, EventArgs e)
@@ -379,6 +399,12 @@ namespace Capa_Vista_Comercial
             // Juan Carlos Sandoval
             Frm_Venta irVenta = new Frm_Venta();
             irVenta.Show();
+            ctrlBitacora.RegistrarAccion(
+                Cls_Usuario_Conectado.iIdUsuario,
+                4402,
+                "Ingresó al submódulo de Ventas y Facturas",
+                true   // sigue logueado
+            );
         }
 
         private void cuentasPorCobrarToolStripMenuItem_Click(object sender, EventArgs e)
@@ -386,6 +412,12 @@ namespace Capa_Vista_Comercial
             // Nelson Godinez
             Frm_Recibos irCxC = new Frm_Recibos();
             irCxC.Show();
+            ctrlBitacora.RegistrarAccion(
+                Cls_Usuario_Conectado.iIdUsuario,
+                4404,
+                "Ingresó al submódulo de Cuentas por Cobrar",
+                true   // sigue logueado
+            );
         }
 
         private void navegadorToolStripMenuItem_Click(object sender, EventArgs e)

@@ -16,3 +16,9 @@ D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_Factura
 D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_Facturas\Capa_Modelo_Facturas\obj\Debug\Capa_Modelo_Facturas.csproj.CoreCompileInputs.cache
 D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_Facturas\Capa_Modelo_Facturas\obj\Debug\Capa_Modelo_Facturas.dll
 D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_Facturas\Capa_Modelo_Facturas\obj\Debug\Capa_Modelo_Facturas.pdb
+C:\AS2\MDI_Comercial\codigo\modulos\comercial\MVC_Facturas\Capa_Modelo_Facturas\bin\Debug\Capa_Modelo_Facturas.dll
+C:\AS2\MDI_Comercial\codigo\modulos\comercial\MVC_Facturas\Capa_Modelo_Facturas\bin\Debug\Capa_Modelo_Facturas.pdb
+C:\AS2\MDI_Comercial\codigo\modulos\comercial\MVC_Facturas\Capa_Modelo_Facturas\obj\Debug\Capa_Modelo_Facturas.csproj.AssemblyReference.cache
+C:\AS2\MDI_Comercial\codigo\modulos\comercial\MVC_Facturas\Capa_Modelo_Facturas\obj\Debug\Capa_Modelo_Facturas.csproj.CoreCompileInputs.cache
+C:\AS2\MDI_Comercial\codigo\modulos\comercial\MVC_Facturas\Capa_Modelo_Facturas\obj\Debug\Capa_Modelo_Facturas.dll
+C:\AS2\MDI_Comercial\codigo\modulos\comercial\MVC_Facturas\Capa_Modelo_Facturas\obj\Debug\Capa_Modelo_Facturas.pdb

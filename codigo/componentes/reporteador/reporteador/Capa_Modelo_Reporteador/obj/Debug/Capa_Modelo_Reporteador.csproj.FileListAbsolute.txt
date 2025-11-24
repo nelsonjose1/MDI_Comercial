@@ -26,3 +26,17 @@ D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\componentes\reporteador\repor
 D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\componentes\reporteador\reporteador\Capa_Modelo_Reporteador\obj\Debug\Capa_Modelo_Reporteador.csproj.CopyComplete
 D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\componentes\reporteador\reporteador\Capa_Modelo_Reporteador\obj\Debug\Capa_Modelo_Reporteador.dll
 D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\componentes\reporteador\reporteador\Capa_Modelo_Reporteador\obj\Debug\Capa_Modelo_Reporteador.pdb
+C:\AS2\MDI_Comercial\codigo\componentes\reporteador\reporteador\Capa_Modelo_Reporteador\bin\Debug\Capa_Modelo_Reporteador.dll
+C:\AS2\MDI_Comercial\codigo\componentes\reporteador\reporteador\Capa_Modelo_Reporteador\bin\Debug\Capa_Modelo_Reporteador.pdb
+C:\AS2\MDI_Comercial\codigo\componentes\reporteador\reporteador\Capa_Modelo_Reporteador\bin\Debug\CrystalDecisions.Shared.dll
+C:\AS2\MDI_Comercial\codigo\componentes\reporteador\reporteador\Capa_Modelo_Reporteador\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\AS2\MDI_Comercial\codigo\componentes\reporteador\reporteador\Capa_Modelo_Reporteador\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\AS2\MDI_Comercial\codigo\componentes\reporteador\reporteador\Capa_Modelo_Reporteador\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\AS2\MDI_Comercial\codigo\componentes\reporteador\reporteador\Capa_Modelo_Reporteador\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\AS2\MDI_Comercial\codigo\componentes\reporteador\reporteador\Capa_Modelo_Reporteador\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\AS2\MDI_Comercial\codigo\componentes\reporteador\reporteador\Capa_Modelo_Reporteador\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\AS2\MDI_Comercial\codigo\componentes\reporteador\reporteador\Capa_Modelo_Reporteador\obj\Debug\Capa_Modelo_Reporteador.csproj.AssemblyReference.cache
+C:\AS2\MDI_Comercial\codigo\componentes\reporteador\reporteador\Capa_Modelo_Reporteador\obj\Debug\Capa_Modelo_Reporteador.csproj.CoreCompileInputs.cache
+C:\AS2\MDI_Comercial\codigo\componentes\reporteador\reporteador\Capa_Modelo_Reporteador\obj\Debug\Capa_Modelo_Reporteador.csproj.CopyComplete
+C:\AS2\MDI_Comercial\codigo\componentes\reporteador\reporteador\Capa_Modelo_Reporteador\obj\Debug\Capa_Modelo_Reporteador.dll
+C:\AS2\MDI_Comercial\codigo\componentes\reporteador\reporteador\Capa_Modelo_Reporteador\obj\Debug\Capa_Modelo_Reporteador.pdb
