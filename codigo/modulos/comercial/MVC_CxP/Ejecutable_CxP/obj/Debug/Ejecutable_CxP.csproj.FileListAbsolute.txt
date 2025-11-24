@@ -1,0 +1,26 @@
+C:\Users\ferna\OneDrive\Escritorio\Proyecto Final Analisis\Modulo_Comercial_CxP\codigo\modulos\comercial\MVC_CxP\Ejecutable_CxP\obj\Debug\Ejecutable_CxP.csproj.AssemblyReference.cache
+C:\Users\ferna\OneDrive\Escritorio\Proyecto Final Analisis\Modulo_Comercial_CxP\codigo\modulos\comercial\MVC_CxP\Ejecutable_CxP\obj\Debug\Ejecutable_CxP.Properties.Resources.resources
+C:\Users\ferna\OneDrive\Escritorio\Proyecto Final Analisis\Modulo_Comercial_CxP\codigo\modulos\comercial\MVC_CxP\Ejecutable_CxP\obj\Debug\Ejecutable_CxP.csproj.GenerateResource.cache
+C:\Users\ferna\OneDrive\Escritorio\Proyecto Final Analisis\Modulo_Comercial_CxP\codigo\modulos\comercial\MVC_CxP\Ejecutable_CxP\obj\Debug\Ejecutable_CxP.csproj.CoreCompileInputs.cache
+C:\Users\ferna\OneDrive\Escritorio\Proyecto Final Analisis\Modulo_Comercial_CxP\codigo\modulos\comercial\MVC_CxP\Ejecutable_CxP\bin\Debug\Ejecutable_CxP.exe.config
+C:\Users\ferna\OneDrive\Escritorio\Proyecto Final Analisis\Modulo_Comercial_CxP\codigo\modulos\comercial\MVC_CxP\Ejecutable_CxP\bin\Debug\Ejecutable_CxP.exe
+C:\Users\ferna\OneDrive\Escritorio\Proyecto Final Analisis\Modulo_Comercial_CxP\codigo\modulos\comercial\MVC_CxP\Ejecutable_CxP\bin\Debug\Ejecutable_CxP.pdb
+C:\Users\ferna\OneDrive\Escritorio\Proyecto Final Analisis\Modulo_Comercial_CxP\codigo\modulos\comercial\MVC_CxP\Ejecutable_CxP\bin\Debug\Capa_Vista_CxP.dll
+C:\Users\ferna\OneDrive\Escritorio\Proyecto Final Analisis\Modulo_Comercial_CxP\codigo\modulos\comercial\MVC_CxP\Ejecutable_CxP\bin\Debug\Capa_Vista_CxP.pdb
+C:\Users\ferna\OneDrive\Escritorio\Proyecto Final Analisis\Modulo_Comercial_CxP\codigo\modulos\comercial\MVC_CxP\Ejecutable_CxP\obj\Debug\Ejecutable_CxP.csproj.CopyComplete
+C:\Users\ferna\OneDrive\Escritorio\Proyecto Final Analisis\Modulo_Comercial_CxP\codigo\modulos\comercial\MVC_CxP\Ejecutable_CxP\obj\Debug\Ejecutable_CxP.exe
+C:\Users\ferna\OneDrive\Escritorio\Proyecto Final Analisis\Modulo_Comercial_CxP\codigo\modulos\comercial\MVC_CxP\Ejecutable_CxP\obj\Debug\Ejecutable_CxP.pdb
+C:\Users\ferna\OneDrive\Escritorio\Backup\MVC_CxP\Ejecutable_CxP\obj\Debug\Ejecutable_CxP.csproj.AssemblyReference.cache
+C:\Users\ferna\OneDrive\Escritorio\Backup\MVC_CxP\Ejecutable_CxP\obj\Debug\Ejecutable_CxP.Properties.Resources.resources
+C:\Users\ferna\OneDrive\Escritorio\Backup\MVC_CxP\Ejecutable_CxP\obj\Debug\Ejecutable_CxP.csproj.GenerateResource.cache
+C:\Users\ferna\OneDrive\Escritorio\Backup\MVC_CxP\Ejecutable_CxP\obj\Debug\Ejecutable_CxP.csproj.CoreCompileInputs.cache
+C:\Users\ferna\OneDrive\Escritorio\Backup\MVC_CxP\Ejecutable_CxP\obj\Debug\Ejecutable_CxP.exe
+C:\Users\ferna\OneDrive\Escritorio\Backup\MVC_CxP\Ejecutable_CxP\obj\Debug\Ejecutable_CxP.pdb
+C:\Users\ferna\OneDrive\Escritorio\Backup\MVC_CxP\Ejecutable_CxP\bin\Debug\Ejecutable_CxP.exe.config
+C:\Users\ferna\OneDrive\Escritorio\Backup\MVC_CxP\Ejecutable_CxP\bin\Debug\Ejecutable_CxP.exe
+C:\Users\ferna\OneDrive\Escritorio\Backup\MVC_CxP\Ejecutable_CxP\bin\Debug\Ejecutable_CxP.pdb
+C:\Users\ferna\OneDrive\Escritorio\Backup\MVC_CxP\Ejecutable_CxP\bin\Debug\Capa_Vista_CxP.dll
+C:\Users\ferna\OneDrive\Escritorio\Backup\MVC_CxP\Ejecutable_CxP\bin\Debug\Capa_Vista_CxP.pdb
+C:\Users\ferna\OneDrive\Escritorio\Backup\MVC_CxP\Ejecutable_CxP\obj\Debug\Ejecutable_CxP.csproj.CopyComplete
+C:\Users\ferna\OneDrive\Escritorio\Proyecto Final Analisis\Modulo_Comercial_CxP\codigo\modulos\comercial\MVC_CxP\Ejecutable_CxP\bin\Debug\Capa_Modelo_CxP.dll
+C:\Users\ferna\OneDrive\Escritorio\Proyecto Final Analisis\Modulo_Comercial_CxP\codigo\modulos\comercial\MVC_CxP\Ejecutable_CxP\bin\Debug\Capa_Modelo_CxP.pdb

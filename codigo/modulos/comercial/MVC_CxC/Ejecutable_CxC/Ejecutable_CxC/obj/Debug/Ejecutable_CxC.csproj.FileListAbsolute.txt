@@ -1,0 +1,56 @@
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\Ejecutable_CxC.exe.config
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\Ejecutable_CxC.exe
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\Ejecutable_CxC.pdb
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\Capa_Vista_CxC.dll
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\Capa_Controlador_CxC.dll
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\Capa_Modelo_CxC.dll
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\Capa_Vista_CxC.pdb
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\Capa_Controlador_CxC.pdb
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\Capa_Modelo_CxC.pdb
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\Ejecutable_CxC\Ejecutable_CxC\obj\Debug\Ejecutable_CxC.csproj.AssemblyReference.cache
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\Ejecutable_CxC\Ejecutable_CxC\obj\Debug\Ejecutable_CxC.Properties.Resources.resources
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\Ejecutable_CxC\Ejecutable_CxC\obj\Debug\Ejecutable_CxC.csproj.GenerateResource.cache
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\Ejecutable_CxC\Ejecutable_CxC\obj\Debug\Ejecutable_CxC.csproj.CoreCompileInputs.cache
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\Ejecutable_CxC\Ejecutable_CxC\obj\Debug\Ejecutable_CxC.csproj.CopyComplete
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\Ejecutable_CxC\Ejecutable_CxC\obj\Debug\Ejecutable_CxC.exe
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\Ejecutable_CxC\Ejecutable_CxC\obj\Debug\Ejecutable_CxC.pdb
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\Ejecutable_CxC.exe.config
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\Ejecutable_CxC.exe
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\Ejecutable_CxC.pdb
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\Capa_Vista_CxC.dll
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\Capa_Controlador_CxC.dll
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\Capa_Modelo_CxC.dll
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\Capa_Vista_CxC.pdb
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\Capa_Controlador_CxC.pdb
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\Capa_Modelo_CxC.pdb
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\obj\Debug\Ejecutable_CxC.csproj.AssemblyReference.cache
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\obj\Debug\Ejecutable_CxC.Properties.Resources.resources
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\obj\Debug\Ejecutable_CxC.csproj.GenerateResource.cache
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\obj\Debug\Ejecutable_CxC.csproj.CoreCompileInputs.cache
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\obj\Debug\Ejecutable_CxC.csproj.CopyComplete
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\obj\Debug\Ejecutable_CxC.exe
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\obj\Debug\Ejecutable_CxC.pdb
+D:\User\Desktop\Modulo_Comercial_CxC - copia\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\Ejecutable_CxC.exe.config
+D:\User\Desktop\Modulo_Comercial_CxC - copia\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\Ejecutable_CxC.exe
+D:\User\Desktop\Modulo_Comercial_CxC - copia\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\Ejecutable_CxC.pdb
+D:\User\Desktop\Modulo_Comercial_CxC - copia\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\Capa_Vista_CxC.dll
+D:\User\Desktop\Modulo_Comercial_CxC - copia\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\Capa_Controlador_CxC.dll
+D:\User\Desktop\Modulo_Comercial_CxC - copia\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\Capa_Modelo_CxC.dll
+D:\User\Desktop\Modulo_Comercial_CxC - copia\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\Capa_Vista_CxC.pdb
+D:\User\Desktop\Modulo_Comercial_CxC - copia\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\Capa_Controlador_CxC.pdb
+D:\User\Desktop\Modulo_Comercial_CxC - copia\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\Capa_Modelo_CxC.pdb
+D:\User\Desktop\Modulo_Comercial_CxC - copia\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\obj\Debug\Ejecutable_CxC.csproj.AssemblyReference.cache
+D:\User\Desktop\Modulo_Comercial_CxC - copia\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\obj\Debug\Ejecutable_CxC.Properties.Resources.resources
+D:\User\Desktop\Modulo_Comercial_CxC - copia\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\obj\Debug\Ejecutable_CxC.csproj.GenerateResource.cache
+D:\User\Desktop\Modulo_Comercial_CxC - copia\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\obj\Debug\Ejecutable_CxC.csproj.CoreCompileInputs.cache
+D:\User\Desktop\Modulo_Comercial_CxC - copia\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\obj\Debug\Ejecutable_CxC.csproj.CopyComplete
+D:\User\Desktop\Modulo_Comercial_CxC - copia\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\obj\Debug\Ejecutable_CxC.exe
+D:\User\Desktop\Modulo_Comercial_CxC - copia\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\obj\Debug\Ejecutable_CxC.pdb
+D:\User\Desktop\Modulo_Comercial_CxC - copia\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\itextsharp.dll
+D:\User\Desktop\Modulo_Comercial_CxC - copia\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\BouncyCastle.Cryptography.dll
+D:\User\Desktop\Modulo_Comercial_CxC - copia\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\itextsharp.xml
+D:\User\Desktop\Modulo_Comercial_CxC - copia\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\BouncyCastle.Cryptography.xml
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\itextsharp.dll
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\BouncyCastle.Cryptography.dll
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\itextsharp.xml
+D:\User\Desktop\Modulo_Comercial_CxC\codigo\modulos\comercial\MVC_CxC\Ejecutable_CxC\Ejecutable_CxC\bin\Debug\BouncyCastle.Cryptography.xml

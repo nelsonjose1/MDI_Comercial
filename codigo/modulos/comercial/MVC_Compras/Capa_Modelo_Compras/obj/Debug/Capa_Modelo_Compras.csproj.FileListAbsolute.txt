@@ -1,0 +1,11 @@
+C:\AS2\Modulo_Comercial\codigo\modulos\comercial\MVC_Compras\Capa_Modelo_Compras\bin\Debug\Capa_Modelo_Compras.dll
+C:\AS2\Modulo_Comercial\codigo\modulos\comercial\MVC_Compras\Capa_Modelo_Compras\bin\Debug\Capa_Modelo_Compras.pdb
+C:\AS2\Modulo_Comercial\codigo\modulos\comercial\MVC_Compras\Capa_Modelo_Compras\obj\Debug\Capa_Modelo_Compras.csproj.CoreCompileInputs.cache
+C:\AS2\Modulo_Comercial\codigo\modulos\comercial\MVC_Compras\Capa_Modelo_Compras\obj\Debug\Capa_Modelo_Compras.dll
+C:\AS2\Modulo_Comercial\codigo\modulos\comercial\MVC_Compras\Capa_Modelo_Compras\obj\Debug\Capa_Modelo_Compras.pdb
+D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_Compras\Capa_Modelo_Compras\bin\Debug\Capa_Modelo_Compras.dll
+D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_Compras\Capa_Modelo_Compras\bin\Debug\Capa_Modelo_Compras.pdb
+D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_Compras\Capa_Modelo_Compras\obj\Debug\Capa_Modelo_Compras.csproj.AssemblyReference.cache
+D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_Compras\Capa_Modelo_Compras\obj\Debug\Capa_Modelo_Compras.csproj.CoreCompileInputs.cache
+D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_Compras\Capa_Modelo_Compras\obj\Debug\Capa_Modelo_Compras.dll
+D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_Compras\Capa_Modelo_Compras\obj\Debug\Capa_Modelo_Compras.pdb

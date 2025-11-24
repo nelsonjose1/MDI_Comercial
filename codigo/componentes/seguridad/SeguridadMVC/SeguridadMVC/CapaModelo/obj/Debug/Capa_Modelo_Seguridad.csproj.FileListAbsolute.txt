@@ -1,0 +1,11 @@
+C:\AS2\Modulo_Comercial\codigo\componentes\seguridad\SeguridadMVC\SeguridadMVC\CapaModelo\bin\Debug\Capa_Modelo_Seguridad.dll
+C:\AS2\Modulo_Comercial\codigo\componentes\seguridad\SeguridadMVC\SeguridadMVC\CapaModelo\bin\Debug\Capa_Modelo_Seguridad.pdb
+C:\AS2\Modulo_Comercial\codigo\componentes\seguridad\SeguridadMVC\SeguridadMVC\CapaModelo\obj\Debug\Capa_Modelo_Seguridad.csproj.CoreCompileInputs.cache
+C:\AS2\Modulo_Comercial\codigo\componentes\seguridad\SeguridadMVC\SeguridadMVC\CapaModelo\obj\Debug\Capa_Modelo_Seguridad.dll
+C:\AS2\Modulo_Comercial\codigo\componentes\seguridad\SeguridadMVC\SeguridadMVC\CapaModelo\obj\Debug\Capa_Modelo_Seguridad.pdb
+D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\componentes\seguridad\SeguridadMVC\SeguridadMVC\CapaModelo\bin\Debug\Capa_Modelo_Seguridad.dll
+D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\componentes\seguridad\SeguridadMVC\SeguridadMVC\CapaModelo\bin\Debug\Capa_Modelo_Seguridad.pdb
+D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\componentes\seguridad\SeguridadMVC\SeguridadMVC\CapaModelo\obj\Debug\Capa_Modelo_Seguridad.csproj.AssemblyReference.cache
+D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\componentes\seguridad\SeguridadMVC\SeguridadMVC\CapaModelo\obj\Debug\Capa_Modelo_Seguridad.csproj.CoreCompileInputs.cache
+D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\componentes\seguridad\SeguridadMVC\SeguridadMVC\CapaModelo\obj\Debug\Capa_Modelo_Seguridad.dll
+D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\componentes\seguridad\SeguridadMVC\SeguridadMVC\CapaModelo\obj\Debug\Capa_Modelo_Seguridad.pdb

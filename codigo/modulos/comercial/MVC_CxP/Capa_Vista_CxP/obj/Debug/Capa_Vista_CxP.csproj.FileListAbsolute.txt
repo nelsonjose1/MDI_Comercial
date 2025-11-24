@@ -1,0 +1,64 @@
+C:\Users\ferna\OneDrive\Escritorio\Proyecto Final Analisis\Modulo_Comercial_CxP\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\bin\Debug\Capa_Vista_CxP.dll
+C:\Users\ferna\OneDrive\Escritorio\Proyecto Final Analisis\Modulo_Comercial_CxP\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\bin\Debug\Capa_Vista_CxP.pdb
+C:\Users\ferna\OneDrive\Escritorio\Proyecto Final Analisis\Modulo_Comercial_CxP\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.csproj.AssemblyReference.cache
+C:\Users\ferna\OneDrive\Escritorio\Proyecto Final Analisis\Modulo_Comercial_CxP\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.csproj.CoreCompileInputs.cache
+C:\Users\ferna\OneDrive\Escritorio\Proyecto Final Analisis\Modulo_Comercial_CxP\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.dll
+C:\Users\ferna\OneDrive\Escritorio\Proyecto Final Analisis\Modulo_Comercial_CxP\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.pdb
+C:\Users\ferna\OneDrive\Escritorio\Proyecto Final Analisis\Modulo_Comercial_CxP\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\bin\Debug\Capa_Controlador_CxP.dll
+C:\Users\ferna\OneDrive\Escritorio\Proyecto Final Analisis\Modulo_Comercial_CxP\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\bin\Debug\Capa_Controlador_CxP.pdb
+C:\Users\ferna\OneDrive\Escritorio\Proyecto Final Analisis\Modulo_Comercial_CxP\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.csproj.CopyComplete
+C:\Users\ferna\OneDrive\Escritorio\Proyecto Final Analisis\Modulo_Comercial_CxP\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.csproj.GenerateResource.cache
+C:\Users\ferna\OneDrive\Escritorio\Proyecto Final Analisis\Modulo_Comercial_CxP\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.Properties.Resources.resources
+C:\Users\ferna\OneDrive\Escritorio\Proyecto Final Analisis\Modulo_Comercial_CxP\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.Frm_CxP_Pagos.resources
+C:\Users\ferna\OneDrive\Escritorio\Proyecto Final Analisis\Modulo_Comercial_CxP\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.Frm_CxP_Pagos_Historial.resources
+C:\Users\ferna\OneDrive\Escritorio\Proyecto Final Analisis\Modulo_Comercial_CxP\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.Frm_CxP_Gestion.resources
+C:\Users\ferna\OneDrive\Escritorio\Proyecto Final Analisis\Modulo_Comercial_CxP\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\bin\Debug\Capa_Modelo_CxP.dll
+C:\Users\ferna\OneDrive\Escritorio\Proyecto Final Analisis\Modulo_Comercial_CxP\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\bin\Debug\Capa_Modelo_CxP.pdb
+C:\Users\ferna\OneDrive\Escritorio\Backup\MVC_CxP\Capa_Vista_CxP\bin\Debug\Capa_Vista_CxP.dll
+C:\Users\ferna\OneDrive\Escritorio\Backup\MVC_CxP\Capa_Vista_CxP\bin\Debug\Capa_Vista_CxP.pdb
+C:\Users\ferna\OneDrive\Escritorio\Backup\MVC_CxP\Capa_Vista_CxP\bin\Debug\Capa_Controlador_CxP.dll
+C:\Users\ferna\OneDrive\Escritorio\Backup\MVC_CxP\Capa_Vista_CxP\bin\Debug\Capa_Modelo_CxP.dll
+C:\Users\ferna\OneDrive\Escritorio\Backup\MVC_CxP\Capa_Vista_CxP\bin\Debug\Capa_Controlador_CxP.pdb
+C:\Users\ferna\OneDrive\Escritorio\Backup\MVC_CxP\Capa_Vista_CxP\bin\Debug\Capa_Modelo_CxP.pdb
+C:\Users\ferna\OneDrive\Escritorio\Backup\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.csproj.AssemblyReference.cache
+C:\Users\ferna\OneDrive\Escritorio\Backup\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.Frm_CxP_Gestion.resources
+C:\Users\ferna\OneDrive\Escritorio\Backup\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.Frm_CxP_Pagos.resources
+C:\Users\ferna\OneDrive\Escritorio\Backup\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.Frm_CxP_Pagos_Historial.resources
+C:\Users\ferna\OneDrive\Escritorio\Backup\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.Properties.Resources.resources
+C:\Users\ferna\OneDrive\Escritorio\Backup\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.csproj.GenerateResource.cache
+C:\Users\ferna\OneDrive\Escritorio\Backup\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.csproj.CoreCompileInputs.cache
+C:\Users\ferna\OneDrive\Escritorio\Backup\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.csproj.CopyComplete
+C:\Users\ferna\OneDrive\Escritorio\Backup\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.dll
+C:\Users\ferna\OneDrive\Escritorio\Backup\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.pdb
+C:\AS2\Modulo_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\bin\Debug\Capa_Vista_CxP.dll
+C:\AS2\Modulo_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\bin\Debug\Capa_Vista_CxP.pdb
+C:\AS2\Modulo_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\bin\Debug\Capa_Controlador_CxP.dll
+C:\AS2\Modulo_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\bin\Debug\Capa_Modelo_CxP.dll
+C:\AS2\Modulo_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\bin\Debug\Capa_Modelo_CxP.pdb
+C:\AS2\Modulo_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\bin\Debug\Capa_Controlador_CxP.pdb
+C:\AS2\Modulo_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.csproj.AssemblyReference.cache
+C:\AS2\Modulo_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.Frm_CxP_Gestion.resources
+C:\AS2\Modulo_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.Frm_CxP_Pagos.resources
+C:\AS2\Modulo_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.Frm_CxP_Pagos_Historial.resources
+C:\AS2\Modulo_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.Properties.Resources.resources
+C:\AS2\Modulo_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.csproj.GenerateResource.cache
+C:\AS2\Modulo_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.csproj.CoreCompileInputs.cache
+C:\AS2\Modulo_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.csproj.CopyComplete
+C:\AS2\Modulo_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.dll
+C:\AS2\Modulo_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.pdb
+D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\bin\Debug\Capa_Vista_CxP.dll
+D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\bin\Debug\Capa_Vista_CxP.pdb
+D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\bin\Debug\Capa_Controlador_CxP.dll
+D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\bin\Debug\Capa_Modelo_CxP.dll
+D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\bin\Debug\Capa_Modelo_CxP.pdb
+D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\bin\Debug\Capa_Controlador_CxP.pdb
+D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.csproj.AssemblyReference.cache
+D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.Frm_CxP_Gestion.resources
+D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.Frm_CxP_Pagos.resources
+D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.Frm_CxP_Pagos_Historial.resources
+D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.Properties.Resources.resources
+D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.csproj.GenerateResource.cache
+D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.csproj.CoreCompileInputs.cache
+D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.csproj.CopyComplete
+D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.dll
+D:\User\Desktop\MDI_Comercial\MDI_Comercial\codigo\modulos\comercial\MVC_CxP\Capa_Vista_CxP\obj\Debug\Capa_Vista_CxP.pdb

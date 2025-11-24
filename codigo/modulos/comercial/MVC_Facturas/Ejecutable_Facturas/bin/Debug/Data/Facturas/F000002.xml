@@ -1,0 +1,53 @@
+<?xml version="1.0" standalone="yes"?>
+<Factura>
+  <xs:schema id="Factura" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="Factura" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Cabecera">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="Numero" type="xs:int" minOccurs="0" />
+                <xs:element name="IdVenta" type="xs:int" minOccurs="0" />
+                <xs:element name="TipoDoc" type="xs:string" minOccurs="0" />
+                <xs:element name="Documento" type="xs:string" minOccurs="0" />
+                <xs:element name="Nombre" type="xs:string" minOccurs="0" />
+                <xs:element name="Apellido" type="xs:string" minOccurs="0" />
+                <xs:element name="Fecha" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="Total" type="xs:decimal" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="Detalle">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="Codigo" type="xs:string" minOccurs="0" />
+                <xs:element name="Producto" type="xs:string" minOccurs="0" />
+                <xs:element name="Cantidad" type="xs:int" minOccurs="0" />
+                <xs:element name="Precio" type="xs:decimal" minOccurs="0" />
+                <xs:element name="Subtotal" type="xs:decimal" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Cabecera>
+    <Numero>2</Numero>
+    <IdVenta>73</IdVenta>
+    <TipoDoc>CF</TipoDoc>
+    <Documento>CF</Documento>
+    <Nombre>Juanka</Nombre>
+    <Apellido>Sandoval</Apellido>
+    <Fecha>2025-11-09T21:47:54.7647882-06:00</Fecha>
+    <Total>90.00</Total>
+  </Cabecera>
+  <Detalle>
+    <Codigo>ALI-005</Codigo>
+    <Producto>Agua Pura 1Lt</Producto>
+    <Cantidad>5</Cantidad>
+    <Precio>18.00</Precio>
+    <Subtotal>90.00</Subtotal>
+  </Detalle>
+</Factura>
